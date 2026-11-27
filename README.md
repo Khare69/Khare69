@@ -72,6 +72,11 @@
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
+1. ❌ Closed PR [#21](https://github.com/Khare69/RFM-Cluster360/pull/21) in [Khare69/RFM-Cluster360](https://github.com/Khare69/RFM-Cluster360)
+2. ❌ Closed PR [#20](https://github.com/Khare69/RFM-Cluster360/pull/20) in [Khare69/RFM-Cluster360](https://github.com/Khare69/RFM-Cluster360)
+3. ❌ Closed PR [#19](https://github.com/Khare69/RFM-Cluster360/pull/19) in [Khare69/RFM-Cluster360](https://github.com/Khare69/RFM-Cluster360)
+4. ❌ Closed PR [#18](https://github.com/Khare69/RFM-Cluster360/pull/18) in [Khare69/RFM-Cluster360](https://github.com/Khare69/RFM-Cluster360)
+5. ❌ Closed PR [#17](https://github.com/Khare69/RFM-Cluster360/pull/17) in [Khare69/RFM-Cluster360](https://github.com/Khare69/RFM-Cluster360)
 <!--END_SECTION:activity-->
 
 ---
